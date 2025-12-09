@@ -4,7 +4,7 @@ Cargar la interfaz .ui y levantar la aplicación.
 """
 
 import sys
-from PyQt5 import QtWidgets, uic
+from PyQt6 import QtWidgets, uic
 from gestor_datos import GestorDatos
 
 
